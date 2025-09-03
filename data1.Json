@@ -1,0 +1,10 @@
+{
+  "status":"success",
+  "message":"welcome to my cloud",
+  "author":"prerana",
+  "data":{
+    "quote":"the future belongs to those who belive in the beauty of their dream",
+    "data":"2005-08-16",
+    "random_number":42
+  }
+}
